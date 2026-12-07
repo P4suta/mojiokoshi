@@ -24,9 +24,9 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          version: 0.13.10
+          version: 0.13.12
           enable-cache: true
 
       - run: uv sync --frozen --only-group dev
@@ -43,9 +43,9 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          version: 0.13.10
+          version: 0.13.12
           enable-cache: true
 
       - name: Install dependencies
@@ -110,7 +110,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0
+      - uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
 
   zizmor:
     name: Actions Security Scan (zizmor)
@@ -125,10 +125,10 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
         with:
-          version: 0.13.10
+          version: 0.13.12
 
       # Pre-seed with a valid, empty SARIF so upload-sarif always has a file
       # to consume, even if zizmor crashes or produces no output.
